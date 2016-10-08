@@ -5,5 +5,3 @@
 ### [3.Sprint-1](https://github.com/SmallerCoder/Project/blob/arch/Sprint-1需求.pptx)
 
 ### [4.Sprint-2](https://github.com/SmallerCoder/Project/blob/arch/Sprint-2需求.pptx)
-
-[xczxc](Project / Server.java)
