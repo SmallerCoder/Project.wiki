@@ -1,6 +1,6 @@
 # 基于Java的实验室教学桌面监控系统
 
-## 一、贡献者（Contributor）
+## 一、贡献者（Contributors）
 
 ![sa](https://github.com/SmallerCoder/Project/blob/master/message.png)
 
