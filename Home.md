@@ -13,7 +13,7 @@
 
 ## [三、系统架构（Architecture）](https://github.com/SmallerCoder/Project/wiki/Architecture)
 
-+ 1、[界面UI](https://github.com/SmallerCoder/Project/blob/arch/ServerUI.png)
++ 1、[界面UI](https://github.com/SmallerCoder/Project/wiki/Architecture)
 
 + 2、
 
