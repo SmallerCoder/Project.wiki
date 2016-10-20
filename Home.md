@@ -1,8 +1,7 @@
 # 基于Java的实验室教学桌面监控系统
 
 ## 一、贡献者（Contributor）
-
-![sad](Project/图形用户界面)
+![sad](Project/微信截图_20161007161724.png)
 
 
 
