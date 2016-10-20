@@ -2,8 +2,8 @@
 
 ## 一、贡献者（Contributor）
 
-
-![sa](Project/message.png)
+![Safari萨达](https://github.com/jikexueyuanwiki/react-native/blob/master/images/Libraries1.png)
+![sa](https://github.com/Project/message.png)
 + 组长：黄佳伟
 > email:2200617539@qq.com
 > QQ:2200617539
