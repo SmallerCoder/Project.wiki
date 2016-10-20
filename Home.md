@@ -2,13 +2,7 @@
 
 ## 一、贡献者（Contributor）
 
-![Safari萨达](https://github.com/jikexueyuanwiki/react-native/blob/master/images/Libraries1.png)
 ![sa](https://github.com/SmallerCoder/Project/blob/master/message.png)
-+ 组长：黄佳伟
-> email:2200617539@qq.com
-> QQ:2200617539
-+ 组员：罗俊钦
-+ 组员：林建伟
 
 ## 二、系统简介（Introduction）
 
