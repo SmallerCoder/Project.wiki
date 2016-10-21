@@ -30,10 +30,10 @@
 
 
 
-## [六、Scrum Meeting](https://github.com/SmallerCoder/Project/wiki/Scrum-Meeting)
+## [六、Scrum Meeting](https://github.com/SmallerCoder/Project/wiki/Scrum-meeting-1)
 
 
 
 
 
-## [七、Scrum Meeting](https://github.com/SmallerCoder/Project/wiki/Scrum Meeting)
+## [七、Scrum Planning](https://github.com/SmallerCoder/Project/wiki/SScrum-planning1)
