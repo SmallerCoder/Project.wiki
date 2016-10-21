@@ -5,7 +5,7 @@
 
 ![](https://github.com/SmallerCoder/Project/blob/GUI/Server%20demo.png)
 
-![](https://github.com/SmallerCoder/Project/blob/GUI/Server%20demo.png1)
+![](https://github.com/SmallerCoder/Project/blob/GUI/Server%20demo1.png)
 
 
 ## 2、
