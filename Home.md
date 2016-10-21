@@ -40,7 +40,9 @@
 
 
 ## [七、Scrum Planning](https://github.com/SmallerCoder/Project/wiki/Scrum-Planning-1)
-
+[+ Planning-1](https://github.com/SmallerCoder/Project/wiki/Home/Scrum20%Planning)
++ Planning-2
++ Planning-3
 
 
 
