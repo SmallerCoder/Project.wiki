@@ -1,3 +1,6 @@
 # 一、系统界面
 
 ## 1、服务端界面
+
+
+![](https://github.com/SmallerCoder/Project/blob/GUI/Server%20demo.png)
