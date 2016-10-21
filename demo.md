@@ -8,4 +8,4 @@
 ![](https://github.com/SmallerCoder/Project/blob/GUI/Server%20demo1.png)
 
 
-## 2、
+## 2、客户端界面
