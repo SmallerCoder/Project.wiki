@@ -21,8 +21,8 @@
 
 ## [四、演示（Demo）](https://github.com/SmallerCoder/Project/wiki/demo)
 
-### 1、教师端界面
-### 2、学生端界面
+### + [教师端界面](https://github.com/SmallerCoder/Project/wiki/demo)
+### + [学生端界面](https://github.com/SmallerCoder/Project/wiki/demo)
 
 
 
