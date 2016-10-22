@@ -2,7 +2,11 @@
 
 ## 一、贡献者（Contributors）
 
-![sa](https://github.com/SmallerCoder/Project/blob/master/message.png)
+姓名（name） | 学校（school） | 专业（Major）| 邮箱（E-mail） | 职位（Position）
+---- | ----- | --------| ----- | --------
+黄佳伟 | 广东财经大学 | 软件工程| 2200617539@qq.com| 组长
+罗俊钦| 广东财经大学| 软件工程| 191715781@qq.com| 组员
+林健伟 | 广东财经大学 | 软件工程| 1561159132@qq.com | 组员
 
 ## 二、系统简介（Introduction）
 
