@@ -8,7 +8,8 @@ Scrum meeting-3
 
 **2.下周要干什么？**
 
-根据Sprint Planning2实现教师端文件发送功能
+
+根据Sprint Planning3 编写接收消息代码调试接收消息功能
 
  **3.有什么问题？**
 
@@ -24,7 +25,7 @@ Scrum meeting-3
 
  **2.下周要干什么？**
 
-根据Sprint Planning2实现教师端屏幕监控功能
+根据Sprint Planning3编写点名签到代码调试点名签到功能
 
  **3.有什么问题？**
 
@@ -41,10 +42,11 @@ Scrum meeting-3
 
 **2.下周要干什么？**
 
-根据Sprint Planning2实现教师端文件发送功能
+
+根据Sprint Planning 3编写远程监控代码，实现远程鼠标操作调试远程监控功能
 
 **3.有什么问题？**
 
 消息接收出现差错
 
-对Sprint Planning2完成进度以及自身实现能力估计不足，Sprint Planning2进度没有完成实现
+对Sprint Planning3完成进度以及自身实现能力估计不足，Sprint Planning3进度没有完成实现
