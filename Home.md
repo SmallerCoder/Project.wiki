@@ -19,9 +19,7 @@
 
 + 1、[界面UI](https://github.com/SmallerCoder/Project/wiki/Architecture)
 
-+ 2、
-
-+ 3、
++ 2、系统架构图
 
 ## [四、演示（Demo）](https://github.com/SmallerCoder/Project/wiki/demo)
 
