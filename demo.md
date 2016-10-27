@@ -20,3 +20,7 @@
 ## 4、发送消息（教师端）
 
 ![](https://github.com/SmallerCoder/Project/blob/master/发送消息.gif)
+
+## 4、发送文件（教师端）
+
+![](https://github.com/SmallerCoder/Project/blob/master/发送文件.gif)
