@@ -24,3 +24,7 @@
 ## 5、发送文件（教师端）
 
 ![](https://github.com/SmallerCoder/Project/blob/master/发送文件.gif)
+
+## 6、提交作业、举手、签到、关闭服务（学生端）
+
+![](https://github.com/SmallerCoder/Project/blob/master/%E6%8F%90%E4%BA%A4%E4%BD%9C%E4%B8%9A%EF%BC%8C%E7%AD%BE%E5%88%B0%EF%BC%8C%E4%B8%BE%E6%89%8B%EF%BC%8C%E5%85%B3%E9%97%AD%E6%9C%8D%E5%8A%A1.gif)
