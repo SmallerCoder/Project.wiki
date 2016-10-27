@@ -15,9 +15,8 @@
 + 在此系统中，老师可以监控学生端电脑、发送文件、发送消息、操控学生电脑等；学生可以向老师端提交文件、发送消息以及举手提问等；教学质量、效
 率大大提高。
 
-## [三、系统架构（Architecture）](https://github.com/SmallerCoder/Project/wiki/Architecture)
+## [三、Product Backlog](https://github.com/SmallerCoder/Project/wiki/Product-Backlog)
 
-+ 1、[界面UI](https://github.com/SmallerCoder/Project/wiki/Architecture)
 
 
 ## [四、演示（Demo）](https://github.com/SmallerCoder/Project/wiki/demo)
@@ -31,8 +30,9 @@
 + [7、远程控制 ](https://github.com/SmallerCoder/Project/wiki/demo)
 
 
-## [五、Product Backlog](https://github.com/SmallerCoder/Project/wiki/Product-Backlog)
+## [五、系统架构（Architecture）](https://github.com/SmallerCoder/Project/wiki/Architecture)
 
++ 1、[界面UI](https://github.com/SmallerCoder/Project/wiki/Architecture)
 
 
 
