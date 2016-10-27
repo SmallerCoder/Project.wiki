@@ -24,7 +24,7 @@
 
 + [1、教师端界面](https://github.com/SmallerCoder/Project/wiki/demo)
 + [2、学生端界面](https://github.com/SmallerCoder/Project/wiki/demo)
-
++ [3、桌面监控与放大监控屏幕](https://github.com/SmallerCoder/Project/blob/wiki/demo)
 
 
 
