@@ -31,4 +31,4 @@
 
 ## 7、远程桌面控制
 
-(https://github.com/SmallerCoder/Project/blob/master/%E8%BF%9C%E7%A8%8B%E6%A1%8C%E9%9D%A2%E6%8E%A7%E5%88%B6.gif)
+![](https://github.com/SmallerCoder/Project/blob/master/%E8%BF%9C%E7%A8%8B%E6%A1%8C%E9%9D%A2%E6%8E%A7%E5%88%B6.gif)
